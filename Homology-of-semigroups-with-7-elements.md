@@ -1,6 +1,26 @@
-## Look up the ids in the table [here](https://github.com/sweeneyde/monoid_homology/blob/main/finite_semigroup_data/7elt_semis.txt).
+# Description
 
+Below, all semigroups of order 7 are sorted by their first several homology groups [H1, H2, H3, ...].
 
+Under each heading is a comma-separated list of integers: the ids of the semigroup in
+the smallsemi GAP package.
+For example, the the data below indicates that `SmallSemigroup(7, 835206)` and `SmallSemigroup(7, 835214)`
+both have homology [0, Z x Z, 0, 0, 0] for dimensions 1-5.
+
+Checking these with the repository here:
+```sage
+sage: for id_ in [835206, 835214]:
+....:     op = op_from_id(7, id_)
+....:     crs = find_best_gens_crs(op, 5)
+....:     print(crs.homology_list(5))
+....:
+[0, Z x Z, 0, 0, 0]
+[0, Z x Z, 0, 0, 0]
+```
+
+# Look up the ids by the row number in the text document [here](https://github.com/sweeneyde/monoid_homology/blob/main/finite_semigroup_data/7elt_semis.txt).
+
+# Data
 
 [0, 0, 0]: (811817 is too many to list)
 
@@ -192,7 +212,7 @@
 
 
 <details>
-<summary>[0, Z x Z, 0, 0, 0] </summary>
+<summary>[0, Z x Z, 0, 0, 0]</summary>
 
 ```
 835206,835214
