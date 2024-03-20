@@ -1,3 +1,25 @@
+# Description
+
+Below are some tables, listing out which semigroups have what homology.
+
+The format is `[H1, H2, H3, ...] : i1,i2,i3,...,ik`:
+* Everything before the colon is a SageMath description of the homology,
+  starting in degree 1, and going as far as I wanted to compute.
+* Everything after the colon is a comma-separated list of the ids in GAP's smallsemi package.
+
+For example, the line `[0, Z, 0, 0, 0] : 123` under 4-element semigroups below
+indicates that the semigroup `SmallSemigroup(4, 123)` in smallsemi
+has the homology of the 2-sphere. This can be computed using this repository as follows:
+
+```sage
+sage: op = op_from_id(4, 123)
+sage: crs = find_best_gens_crs(op, 5)
+sage: crs.homology_list(5)
+[0, Z, 0, 0, 0]
+```
+
+# The data
+
 <details>
 <summary>Homology of 0-element semigroups</summary>
 
