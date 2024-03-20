@@ -18,7 +18,7 @@ sage: for id_ in [835206, 835214]:
 [0, Z x Z, 0, 0, 0]
 ```
 
-# Look up the ids by the row number in the text document [here](https://github.com/sweeneyde/monoid_homology/blob/main/finite_semigroup_data/7elt_semis.txt).
+One can also look up the ids by the row number in the text document [here](https://github.com/sweeneyde/monoid_homology/blob/main/finite_semigroup_data/7elt_semis.txt).
 
 # Data
 
