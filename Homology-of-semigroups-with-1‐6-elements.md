@@ -18,6 +18,8 @@ sage: crs.homology_list(5)
 [0, Z, 0, 0, 0]
 ```
 
+One can also look up the ids by the row number in the text document [here](https://github.com/sweeneyde/monoid_homology/tree/main/finite_semigroup_data/).
+
 # The data
 
 <details>
