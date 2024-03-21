@@ -188,7 +188,7 @@ One can also look up the ids by the row number in the text document [here](https
 
 
 <details>
-<summary>[0, Z, Z x Z x Z, Z^9]</summary>
+<summary>[0, Z, Z x Z x Z, Z^9, Z^27]</summary>
 
 ```
 558464,716602,719964,766521
