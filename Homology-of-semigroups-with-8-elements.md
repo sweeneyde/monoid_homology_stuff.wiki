@@ -411,7 +411,7 @@ Of the remaining `1_573_467` semigroups, `1_534_657` (97.5%) have first two homo
 ```
 </details>
 <details>
-<summary>[0, Z, Z x Z, Z x Z, Z x Z x Z x Z] (1 semigroup)</summary>
+<summary>[0, Z, Z x Z, Z x Z, Z x Z x Z x Z, Z^8] (1 semigroup)</summary>
 
 ```
 8992825
@@ -511,7 +511,7 @@ Of the remaining `1_573_467` semigroups, `1_534_657` (97.5%) have first two homo
 [0, Z, Z x Z x Z, Z^9] : 39
 [0, Z, Z x Z, Z x Z x Z x Z] : 263
 [0, Z, Z x Z, Z x Z x Z] : 63
-[0, Z, Z x Z, Z x Z, Z x Z x Z x Z] : 1
+[0, Z, Z x Z, Z x Z, Z x Z x Z x Z, Z^8] : 1
 [0, Z, Z, 0, 0, 0] : 7
 [0, Z, Z, Z x Z] : 68
 [0, Z, Z, Z] : 937
