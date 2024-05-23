@@ -1,5 +1,5 @@
 # Description
-Below, all semigroups of order 7 are sorted by their first several homology groups [H1, H2, H3, ...].
+Below, all semigroups of order 8 are sorted by their first several homology groups [H1, H2, H3, ...].
 
 Under each heading is a comma-separated list of integers: the ids of the semigroup in
 the smallsemi GAP package.
