@@ -1,5 +1,5 @@
 # Description
-Below, all semigroups of order 8 are sorted by their first several homology groups [H1, H2, H3, ...].
+Below, all semigroups of order 7 are sorted by their first several homology groups [H1, H2, H3, ...].
 
 Under each heading is a comma-separated list of integers: the ids of the semigroup in
 the smallsemi GAP package.
@@ -8,14 +8,14 @@ Up to isomorphism and anti-isomorphism, there are `1_843_120_128` semigroups of 
 
 Of these, `1_841_546_661` (99.91%) have a left- or right-zero element, and thus have trivial homology.
 
-Of the remaining `1_573_467` semigroups, `1_534_657` (97.5%) have first two homology groups `[C2, 0]`.
+Of the remaining `1_573_467` semigroups, `1_534_631` (97.5%) have first two homology groups `[C2, 0, C2]`.
 # Data
 <details>
 <summary>[0, 0, 0, 0, 0, 0] with zero element (1841546661 semigroups)</summary>
 (Too many to list)
 </details>
 <details>
-<summary>[C2, 0] (1534657 semigroups)</summary>
+<summary>[C2, 0, C2] (1534631 semigroups)</summary>
 (Too many to list)
 </details>
 <details>
@@ -198,6 +198,13 @@ Of the remaining `1_573_467` semigroups, `1_534_657` (97.5%) have first two homo
 
 ```
 7851208,7851220,7852031,7852044,7853447,7853453,9726251,9726254,9726277,9726286,9726817,9727632,9727655,9727664,9728240,9728249,9728951,9809223,9809561,10139089,10145402,10507166,10507879,10507881,10507947,10942420,10942514,10950329,10979971
+```
+</details>
+<details>
+<summary>[C2, 0, C6, 0, C2, 0] (26 semigroups)</summary>
+
+```
+1739058,1739059,1739060,1739061,4349608,4349609,4635126,4635127,4635128,4635170,4635171,4635172,4635189,4635190,7620921,7620922,7620923,7897272,7897273,7897274,7897583,7897584,7897585,7897620,7897634,7897641
 ```
 </details>
 <details>
@@ -520,7 +527,8 @@ Of the remaining `1_573_467` semigroups, `1_534_657` (97.5%) have first two homo
 [C2 x C2, C2, C2 x C2 x C2, C2 x C2] : 1596
 [C2 x C2, C2, C2 x C2 x C4, C2 x C2, C2 x C2 x C2 x C2, C2 x C2 x C2] : 1
 [C2 x C4, C2, C2 x C2 x C4, C2 x C2, C2 x C2 x C2 x C4, C2 x C2 x C2] : 1
-[C2, 0] : 1534657
+[C2, 0, C2] : 1534631
+[C2, 0, C6, 0, C2, 0] : 26
 [C2, Z, C2, 0, C2, 0] : 1
 [C3, 0, C3] : 23578
 [C4, 0, C4, 0] : 2573
