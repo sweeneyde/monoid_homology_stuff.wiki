@@ -348,7 +348,7 @@ Of the remaining `1_573_467` semigroups, `1_534_631` (97.5%) have first two homo
 ```
 </details>
 <details>
-<summary>[0, Z, 0, Z, C2, Z] (3 semigroups)</summary>
+<summary>[0, Z, 0, Z, C2, Z, C2 x C2 x C2] (3 semigroups)</summary>
 
 ```
 9726781,10506735,10511331
@@ -539,7 +539,7 @@ Of the remaining `1_573_467` semigroups, `1_534_631` (97.5%) have first two homo
 [0, Z, 0, 0] : 2353
 [0, Z, 0, Z x Z, 0] : 34
 [0, Z, 0, Z, 0] : 102
-[0, Z, 0, Z, C2, Z] : 3
+[0, Z, 0, Z, C2, Z, C2 x C2 x C2] : 3
 [0, Z, 0, Z, Z] : 38
 [0, Z, C2 x C2, C2, C2 x C2 x C2, C2 x C2] : 2
 [0, Z, C2, 0, C2] : 146
