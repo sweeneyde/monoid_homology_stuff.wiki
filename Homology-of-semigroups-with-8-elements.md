@@ -229,7 +229,7 @@ Of the remaining `1_573_467` semigroups, `1_534_631` (97.5%) have first three ho
 ```
 </details>
 <details>
-<summary>[0, Z, Z x C2, Z x C2 x C2, Z x C2^5, Z x C2^10] (20 semigroups)</summary>
+<summary>[0, Z, Z x C2, Z x C2 x C2, Z x C2^5, Z x C2^10, Z x C2^21, Z x C2^42, Z x C2^85, Z x C2^170] (20 semigroups)</summary>
 
 ```
 9726722,9726896,9728942,9729018,9836511,9861019,10329224,10506621,10506788,10507170,10510575,10510802,10949196,10949250,10949304,10949387,10950648,10964017,10964081,10971737
@@ -362,7 +362,7 @@ Of the remaining `1_573_467` semigroups, `1_534_631` (97.5%) have first three ho
 ```
 </details>
 <details>
-<summary>[0, Z, Z x Z x C2, Z x Z x Z x Z x C2 x C2 x C2 x C2, Z^8 x C2^15, Z^16 x C2^50, Z^32 x C2^161] (3 semigroups)</summary>
+<summary>[0, Z, Z x Z x C2, Z x Z x Z x Z x C2 x C2 x C2 x C2, Z^8 x C2^15, Z^16 x C2^50, Z^32 x C2^161, Z^64 x C2^504] (3 semigroups)</summary>
 
 ```
 9729320,10507188,10511301
@@ -474,7 +474,7 @@ Of the remaining `1_573_467` semigroups, `1_534_631` (97.5%) have first three ho
 ```
 </details>
 <details>
-<summary>[C2 x C2 x C2, C2 x C2 x C2, C2^7, C2^8, C2^13, C2^15] (1 semigroup)</summary>
+<summary>[C2 x C2 x C2, C2 x C2 x C2, C2^7, C2^8, C2^13, C2^15, C2^21, C2^24, C2^31, C2^35] (1 semigroup)</summary>
 
 ```
 28256
@@ -488,7 +488,7 @@ Of the remaining `1_573_467` semigroups, `1_534_631` (97.5%) have first three ho
 ```
 </details>
 <details>
-<summary>[C2 x C2, C2, C2 x C2 x C4, C2 x C2, C2 x C2 x C2 x C2, C2 x C2 x C2] (1 semigroup)</summary>
+<summary>[C2 x C2, C2, C2 x C2 x C4, C2 x C2, C2 x C2 x C2 x C2, C2 x C2 x C2, C2 x C2 x C2 x C2 x C4, C2 x C2 x C2 x C2, C2^6, C2^5] (1 semigroup)</summary>
 
 ```
 630975
@@ -561,10 +561,10 @@ Of the remaining `1_573_467` semigroups, `1_534_631` (97.5%) have first three ho
 [0, Z, C2, Z, C2 x C2 x C2, Z x C2, C2^7, Z x C2^5, C2^16, Z x C2^17] : x3
 [0, Z, C3, 0, C3, 0, C3, 0, C3, 0] : x7
 [0, Z, C4, 0, C4, 0, C4, 0, C4, 0] : x2
-[0, Z, Z x C2, Z x C2 x C2, Z x C2^5, Z x C2^10] : x20
+[0, Z, Z x C2, Z x C2 x C2, Z x C2^5, Z x C2^10, Z x C2^21, Z x C2^42, Z x C2^85, Z x C2^170] : x20
 [0, Z, Z x C2, Z x C2, Z x C2 x C2, Z x C2 x C2, Z x C2 x C2 x C2, Z x C2 x C2 x C2, Z x C2 x C2 x C2 x C2, Z x C2 x C2 x C2 x C2] : x2
 [0, Z, Z x C3, Z x C3 x C3, Z x C3^5, Z x C3^10, Z x C3^21, Z x C3^42, Z x C3^85, Z x C3^170] : x1
-[0, Z, Z x Z x C2, Z x Z x Z x Z x C2 x C2 x C2 x C2, Z^8 x C2^15, Z^16 x C2^50, Z^32 x C2^161] : x3
+[0, Z, Z x Z x C2, Z x Z x Z x Z x C2 x C2 x C2 x C2, Z^8 x C2^15, Z^16 x C2^50, Z^32 x C2^161, Z^64 x C2^504] : x3
 [0, Z, Z x Z x Z x Z, Z^16, Z^64, Z^256] : x8
 [0, Z, Z x Z x Z, Z^8, Z^21, Z^55] : x128
 [0, Z, Z x Z x Z, Z^9, Z^27, Z^81, Z^243] : x39
@@ -578,10 +578,10 @@ Of the remaining `1_573_467` semigroups, `1_534_631` (97.5%) have first three ho
 [0, Z, Z, Z x Z, Z x Z x Z x Z, Z^8, Z^16, Z^32, Z^64, Z^128] : x10
 [0, Z, Z, Z x Z, Z x Z x Z, Z^5, Z^8, Z^13, Z^21, Z^34] : x58
 [0, Z, Z, Z, Z, Z, Z, Z, Z, Z] : x937
-[C2 x C2 x C2, C2 x C2 x C2, C2^7, C2^8, C2^13, C2^15] : x1
+[C2 x C2 x C2, C2 x C2 x C2, C2^7, C2^8, C2^13, C2^15, C2^21, C2^24, C2^31, C2^35] : x1
 [C2 x C2, 0, C8, 0, C2 x C2, 0, C8, 0, C2 x C2, 0] : x1
 [C2 x C2, C2, C2 x C2 x C2, C2 x C2, C2 x C2 x C2 x C2, C2 x C2 x C2, C2^5, C2 x C2 x C2 x C2, C2^6, C2^5] : x1596
-[C2 x C2, C2, C2 x C2 x C4, C2 x C2, C2 x C2 x C2 x C2, C2 x C2 x C2] : x1
+[C2 x C2, C2, C2 x C2 x C4, C2 x C2, C2 x C2 x C2 x C2, C2 x C2 x C2, C2 x C2 x C2 x C2 x C4, C2 x C2 x C2 x C2, C2^6, C2^5] : x1
 [C2 x C4, C2, C2 x C2 x C4, C2 x C2, C2 x C2 x C2 x C4, C2 x C2 x C2, C2 x C2 x C2 x C2 x C4, C2 x C2 x C2 x C2, C2^5 x C4, C2^5] : x1
 [C2, 0, C2, 0, C2, 0, C2, 0, C2, 0] : x1534631
 [C2, 0, C6, 0, C2, 0, C6, 0, C2, 0] : x26
