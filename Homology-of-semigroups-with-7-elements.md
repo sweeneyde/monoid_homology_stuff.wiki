@@ -152,7 +152,7 @@ One can also look up the ids by the row number in the text document [here](https
 ```
 </details>
 <details>
-<summary>[0, Z, Z x Z x Z, Z^9, Z^27, Z^81, Z^243, Z^729] (4 semigroups)</summary>
+<summary>[0, Z, Z x Z x Z, Z^9, Z^27, Z^81, Z^243, Z^729, Z^2187, Z^6561] (4 semigroups)</summary>
 
 ```
 558464,716602,719964,766521
@@ -234,7 +234,7 @@ One can also look up the ids by the row number in the text document [here](https
 [0, Z, C2, 0, C2, 0, C2, 0, C2, 0] : x12
 [0, Z, C3, 0, C3, 0, C3, 0, C3, 0] : x1
 [0, Z, Z x C2, Z x C2 x C2, Z x C2^5, Z x C2^10, Z x C2^21, Z x C2^42, Z x C2^85, Z x C2^170] : x1
-[0, Z, Z x Z x Z, Z^9, Z^27, Z^81, Z^243, Z^729] : x4
+[0, Z, Z x Z x Z, Z^9, Z^27, Z^81, Z^243, Z^729, Z^2187, Z^6561] : x4
 [0, Z, Z x Z, Z x Z x Z x Z, Z^8, Z^16, Z^32, Z^64, Z^128, Z^256] : x18
 [0, Z, Z x Z, Z x Z x Z, Z x Z x Z x Z, Z^5, Z^6, Z^7, Z^8, Z^9] : x9
 [0, Z, Z, Z, Z, Z, Z, Z, Z, Z] : x72
